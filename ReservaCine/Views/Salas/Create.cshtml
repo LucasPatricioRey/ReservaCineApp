@@ -1,0 +1,41 @@
+﻿@model ReservaCine.Models.Sala
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Crear</h1>
+
+<h4>Sala</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Numero" class="control-label"></label>
+                <input asp-for="Numero" class="form-control" />
+                <span asp-validation-for="Numero" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CapacidadButacas" class="control-label"></label>
+                <input asp-for="CapacidadButacas" class="form-control" />
+                <span asp-validation-for="CapacidadButacas" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TipoSalaId" class="control-label"> Tipo de sala</label>
+                <select asp-for="TipoSalaId" class="form-control" asp-items="ViewBag.TipoSalaId"></select>
+                <span asp-validation-for="TipoSalaId" class="text-danger"></span>
+            </div>
+            <div class="form-group d-flex justify-content-between">
+                <button type="submit" name="accion" value="crear" class="btn btn-primary">Crear</button>
+                <button type="submit" name="accion" value="siguiente" class="btn btn-success">Siguiente</button>
+                <a asp-controller="TipoSalas" asp-action="Index" class="btn btn-secondary">Volver atrás</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

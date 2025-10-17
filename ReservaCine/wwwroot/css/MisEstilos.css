@@ -1,0 +1,14 @@
+﻿.navbar-brand {
+    display: block;
+    background: url('../img/LTL CINEMA.png') no-repeat center center;
+    background-size: contain; /* Mejor para logos */
+    height: 40px;
+    width: 120px; /* Proporción recomendada */
+    margin: 0;
+    padding: 5px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
