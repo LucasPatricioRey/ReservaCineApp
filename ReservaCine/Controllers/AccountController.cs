@@ -58,12 +58,12 @@ namespace ReservaCine.Controllers
         }
 
 
-        /*public async Task<IActionResult> CerrarSesion()
+        public async Task<IActionResult> CerrarSesion()
         {
             await _signInManager.SignOutAsync();
             return RedirectToAction("Index", "Home");
         }
-        */
+        
         public IActionResult IniciarSesion()
         {
             return View();
